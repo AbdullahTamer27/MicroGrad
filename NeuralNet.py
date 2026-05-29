@@ -1,5 +1,5 @@
 import random
-from MicroGrad.Value import Value
+from Value import Value
 
 class Module:
     def zero_grad(self):
